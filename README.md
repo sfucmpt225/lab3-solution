@@ -2,7 +2,7 @@
 CMPT 225 Lab3 Solution
 
 ## Overview
-You will implement two generic list classes from scratch, `SinglyLinkedList<E>` and `DoublyLinkedList<E>`. The lab is graded out of 100 points: 50 points for each class and 10 points for code quality.
+You will implement two generic list classes from scratch, `SinglyLinkedList<E>` and `DoublyLinkedList<E>`. The lab is graded out of 100 points: 45 points for each class and 10 points for code quality.
 
 Both classes store elements in nodes and keep three fields: `head` (the first node), `tail` (the last node), and `size`. A singly linked node points only to the next node. A doubly linked node also points back to the previous one, which changes the cost of several operations.
 
@@ -126,8 +126,8 @@ Before submitting, check that both classes compile with the unmodified `Demo.jav
 
 | Component | Points | 
 | --- | --- |
-| Part A: SinglyLinkedList | 50 |
-| Part B: DoublyLinkedList | 50 |
+| Part A: SinglyLinkedList | 45 |
+| Part B: DoublyLinkedList | 45 |
 | Part D: Code quality | 10 | 
 | Total | 100 |  
 

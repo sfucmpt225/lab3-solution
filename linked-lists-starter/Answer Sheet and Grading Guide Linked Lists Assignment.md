@@ -1,12 +1,9 @@
 # Answer Sheet and Grading Guide: Linked Lists Assignment
-
-Oct 1, 2026 · @Amin Jafarpour
-
-The autograder scores Parts A and B (80 points); you grade Parts C and D by hand (20 points) with this sheet. It is for instructors and TAs only, so do not share it with students.
+The autograder scores Parts A and B (90 points); you grade Parts C and by hand (10 points) with this sheet. Do not share it with students.
 
 ## Grading workflow
 
-The grading kit, `linked-lists-grading-kit.zip`, holds the autograder (`LinkedListGrader.java`), a batch script (`grade_all.sh`), and the reference solution. Grade each submission in a fresh folder so files never mix between students.
+The autograder (`LinkedListGrader.java`), a batch script (`grade_all.sh`), and the reference solution. Grade each submission in a fresh folder so files never mix between students.
 
 | Step | Action |
 | --- | --- |
@@ -15,13 +12,13 @@ The grading kit, `linked-lists-grading-kit.zip`, holds the autograder (`LinkedLi
 | 3. Run | Run `java LinkedListGrader`, or add `-q` to show only failures and the summary. |
 | 4. Check warnings | Read any `WARN` lines in the pre-flight section and apply the matching policy. |
 | 5. Record | Copy the Part A and Part B scores from the summary into the score sheet. |
-| 6. Hand-grade | Mark Part C with the model answers and Part D with the rubric. |
+| 6. Hand-grade | Mark Part C with the model answers. |
 
 To grade a whole class, put one folder per student inside a `submissions` folder and run `./grade_all.sh submissions/ > scores.csv` on macOS, Linux, or WSL. Each student's full output is saved as `grader-output.txt` in their folder.
 
 Each check builds its input lists directly from the fields, so a bug costs only the checks for the method that has it. Checks run in a separate JVM with a 3-second limit each; a hung check is killed and grading continues. On a slow machine, raise the limit with `java -Dtimeout=6000 LinkedListGrader`. To re-run selected checks, pass their ids, as in `java LinkedListGrader A7 B10.2`.
 
-For calibration, the reference solution scores 80/80 in about 2 seconds, and the unmodified starter scores 0/80.
+For calibration, the reference solution scores 90/90 in about 2 seconds, and the unmodified starter scores 0/90.
 
 ## Score sheet
 
@@ -29,19 +26,15 @@ Copy this table for each student. The automated scores come from the grader's la
 
 | Component | Max | Score | Notes |
 | --- | --- | --- | --- |
-| Part A: SinglyLinkedList (automated) | 40 |  |  |
-| Part B: DoublyLinkedList (automated) | 40 |  |  |
-| Part C, Q1: complexity table | 4 |  |  |
-| Part C, Q2: removeLast | 2 |  |  |
-| Part C, Q3: closer-end get | 2 |  |  |
-| Part C, Q4: when to use each list | 2 |  |  |
+| Part A: SinglyLinkedList (automated) | 45 |  |  |
+| Part B: DoublyLinkedList (automated) | 45 |  |  |
 | Part D: readability | 4 |  |  |
 | Part D: structure | 3 |  |  |
 | Part D: robustness | 3 |  |  |
 | Policy deductions |  |  |  |
 | Total | 100 |  |  |
 
-## Part A: SinglyLinkedList checks (40 points)
+## Part A: SinglyLinkedList checks (45 points) !@#
 
 Each check is worth 1 point. The grader prints every check's id and description, so this table only groups them and names the usual cause of a failure.
 
