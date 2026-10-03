@@ -79,5 +79,13 @@ Implement the 11 stubs in `DoublyLinkedList.java`. Methods shared with Part A ke
 
 **Note 4**: `isPalindrome()` returns `true` when the list reads the same forward and backward, such as `[r, a, c, e, c, a, r]` or `[1, 2, 2, 1]`. Empty and one-element lists are palindromes. Move one reference forward from `head` and one backward from `tail`, comparing elements with `equals()`, without modifying or copying the list.
 
+## Part C: Code quality (10 points)
+The marker will your code and awards up to 10 points on three criteria.
+| Criterion | Points | What earns full marks |
+| --- | --- | --- |
+| Readability | 4 | Clear names, consistent formatting, and short comments on where node links change in a non-obvious way |
+| Structure | 3 | Shared private helpers, such as one method that finds the node at an index, instead of repeated traversal code |
+| Robustness | 3 | Arguments checked before the list changes, exceptions with informative messages, and no leftover debug printing |
+
 
 

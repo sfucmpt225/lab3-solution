@@ -6,36 +6,10 @@ By the end you should be able to change a linked structure without corrupting it
 
 
 
-## Part C: Written questions (10 points)
 
-Answer in a PDF or plain-text file, in a few sentences per question.
 
-**Q1 (4 points).** Give the worst-case time of each operation in your two implementations, where n is the list's size.
 
-| Operation | SinglyLinkedList | DoublyLinkedList |
-| --- | --- | --- |
-| `addFirst` |  |  |
-| `addLast` |  |  |
-| `removeFirst` |  |  |
-| `removeLast` |  |  |
-| `get(i)` |  |  |
-| `indexOf(e)` |  |  |
 
-**Q2 (2 points).** Your singly linked list keeps a `tail` reference, yet `removeLast()` is still O(n). Explain why, and name the field of the doubly linked node that makes it O(1).
-
-**Q3 (2 points).** Your doubly linked `get(i)` starts from the closer end. For a list of n elements, about how many links can it follow at most? Does this change its Big-O class compared with the singly linked `get(i)`? Explain.
-
-**Q4 (2 points).** Describe one situation where a singly linked list is the better choice and one where a doubly linked list is clearly better. Justify each with the cost of an operation or with memory use.
-
-## Part D: Code quality (10 points)
-
-A TA reads your code and awards up to 10 points on three criteria.
-
-| Criterion | Points | What earns full marks |
-| --- | --- | --- |
-| Readability | 4 | Clear names, consistent formatting, and short comments where links change in a non-obvious way |
-| Structure | 3 | Shared private helpers, such as one method that finds the node at an index, instead of repeated traversal code |
-| Robustness | 3 | Arguments checked before the list changes, exceptions with informative messages, and no leftover debug printing |
 
 ## Example
 
