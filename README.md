@@ -115,23 +115,21 @@ System.out.println(d.toReverseString());  // [1, 3, 2, 1]
 System.out.println(d.isPalindrome());     // false
 ```
 
-## Testing and grading
 
-The checks target the places where linked-list bugs hide: empty and one-element lists, the first and last nodes, invalid arguments, and duplicate values. Some compare thousands of random operations against Java's built-in collections. Others time your methods on lists of 100,000 to 300,000 elements, so a method slower than its required bound fails.
 
-Each check builds its input lists directly from the fields, so a bug in one method costs only that method's checks. Call `checkInvariants()` after every operation in your own tests. It is package-private, so any test class in the same folder can call it.
 
 ## Submission
 
-Submit three files: `SinglyLinkedList.java`, `DoublyLinkedList.java`, and your Part C answers as a PDF or text file. Before submitting, check that both classes compile with the unmodified `Demo.java` and that its output matches the comments. Your instructor sets the due date and late policy.
+The checks target the places where linked-list bugs hide: empty and one-element lists, the first and last nodes, invalid arguments, and duplicate values. 
 
-| Component | Points | Graded by |
-| --- | --- | --- |
-| Part A: SinglyLinkedList | 40 | Automated checks |
-| Part B: DoublyLinkedList | 40 | Automated checks |
-| Part C: Written questions | 10 | TA |
-| Part D: Code quality | 10 | TA |
-| Total | 100 |  |
+Before submitting, check that both classes compile with the unmodified `Demo.java` and that its output matches the comments. 
+
+| Component | Points | 
+| --- | --- |
+| Part A: SinglyLinkedList | 50 |
+| Part B: DoublyLinkedList | 50 |
+| Part D: Code quality | 10 | 
+| Total | 100 |  
 
 
 
