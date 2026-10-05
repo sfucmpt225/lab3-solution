@@ -34,7 +34,7 @@ Copy this table for each student. The automated scores come from the grader's la
 | Policy deductions |  |  |  |
 | Total | 100 |  |  |
 
-## Part A: SinglyLinkedList checks (45 points) !@#
+## Part A: SinglyLinkedList checks (45 points) 
 
 Each check is worth 1 point. The grader prints every check's id and description, so this table only groups them and names the usual cause of a failure.
 
@@ -91,37 +91,8 @@ Each failure line explains what went wrong, and when student code threw an excep
 | `unexpected UnsupportedOperationException: TODO` | The method was never implemented |
 | `the test JVM stopped unexpectedly` | Student code called `System.exit` |
 
-## Part C: Model answers (10 points)
 
-Accept any wording that shows the same reasoning.
-
-**Q1 (4 points).** Take off 0.5 per wrong cell, down to 0.
-
-| Operation | SinglyLinkedList | DoublyLinkedList |
-| --- | --- | --- |
-| `addFirst` | O(1) | O(1) |
-| `addLast` | O(1) | O(1) |
-| `removeFirst` | O(1) | O(1) |
-| `removeLast` | O(n) | O(1) |
-| `get(i)` | O(n) | O(n), or O(min(i, n − i)) |
-| `indexOf(e)` | O(n) | O(n) |
-
-Accept O(n/2) for the doubly linked `get(i)`, with a comment that Big-O drops constant factors.
-
-**Q2 (2 points).** Removing the last node means making the second-to-last node the new tail and setting its `next` to null. Singly linked nodes point only forward, so finding that node takes a walk of n − 1 links from `head`. The doubly linked node's `prev` field gives it directly as `tail.prev`, so the removal is O(1). Give 1 point for explaining the need to find the second-to-last node and 1 point for naming `prev`.
-
-**Q3 (2 points).** At most ⌊(n − 1)/2⌋ links, roughly n/2, because an index in the front half is reached from `head` and one in the back half from `tail`. The Big-O class is still O(n), since halving the work is a constant factor. Give 1 point for about n/2 (accept n/2 or ⌊n/2⌋) and 1 point for "still O(n)" with that reason.
-
-**Q4 (2 points).** Give 1 point for each situation that comes with a justification tied to cost or memory. Strong answers include these.
-
-| Better choice | Situation | Justification |
-| --- | --- | --- |
-| Singly linked | A stack, or a FIFO queue that adds at the tail and removes at the head | Every operation it needs is O(1), and each node stores one fewer reference: n + 2 references in total versus 2n + 2 |
-| Doubly linked | A deque that removes from both ends | `removeLast` is O(1) instead of O(n) |
-| Doubly linked | Backward traversal, such as undo and redo or browser history | A full backward walk is O(n) with `prev`, but O(n²) in a singly linked list without extra memory |
-| Doubly linked | Removing a node you already hold, as in an LRU cache | Unlinking is O(1) because the node knows its predecessor |
-
-## Part D: Code quality rubric (10 points)
+## Part C: Code quality rubric (10 points)
 
 Read both classes once and score the three criteria. Do not take points here for bugs the automated checks already penalized.
 
